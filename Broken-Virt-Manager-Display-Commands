@@ -1,0 +1,1095 @@
+marcus@BORBTRON-5000:~$ sudo dmesg
+
+[   26.977351] systemd[1]: Expecting device dev-disk-by\x2duuid-f226fed3\x2dd6ca\x2d46d7\x2d9884\x2d842cd3a7eb44.device - /dev/disk/by-uuid/f226fed3-d6ca-46d7-9884-842cd3a7eb44...
+[   26.977359] systemd[1]: Reached target imports.target - Image Downloads.
+[   26.977364] systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[   26.977373] systemd[1]: Reached target nss-user-lookup.target - User and Group Name Lookups.
+[   26.977382] systemd[1]: Reached target slices.target - Slice Units.
+[   26.977388] systemd[1]: Reached target swap.target - Swaps.
+[   26.977395] systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[   26.977401] systemd[1]: Reached target virt-guest-shutdown.target - libvirt guests shutdown target.
+[   26.977713] systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+[   26.977758] systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+[   26.979693] systemd[1]: Listening on rpcbind.socket - RPCbind Server Activation Socket.
+[   26.979754] systemd[1]: Listening on syslog.socket - Syslog Socket.
+[   26.980278] systemd[1]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+[   26.980685] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[   26.981178] systemd[1]: Listening on systemd-factory-reset.socket - Factory Reset Management.
+[   26.981212] systemd[1]: Listening on systemd-hostnamed.socket - Hostname Service Socket.
+[   26.981254] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[   26.981296] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[   26.981920] systemd[1]: Listening on systemd-mute-console.socket - Console Output Muting Service Socket.
+[   26.982327] systemd[1]: Listening on systemd-repart.socket - Disk Repartitioning Service Socket.
+[   26.982824] systemd[1]: Listening on systemd-storage-block.socket - Simple Block Device Backed Storage Provider.
+[   26.983337] systemd[1]: Listening on systemd-storage-fs.socket - Simple File System Backed Storage Provider.
+[   26.983376] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[   26.983401] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[   26.983438] systemd[1]: Listening on systemd-udevd-varlink.socket - udev Varlink Socket.
+[   26.984018] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[   26.984477] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[   26.985052] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[   26.985605] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[   26.985638] systemd[1]: tmp.mount: Directory /tmp to mount over is not empty, mounting anyway.
+[   26.986190] systemd[1]: Mounting tmp.mount - Temporary Directory /tmp...
+[   26.986237] systemd[1]: auth-rpcgss-module.service - Kernel Module supporting RPCSEC_GSS skipped, unmet condition check ConditionPathExists=/etc/krb5.keytab
+[   26.986975] systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+[   26.987503] systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[   26.987918] systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[   26.987934] systemd[1]: modprobe@configfs.service - Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[   26.988380] systemd[1]: Mounting sys-kernel-config.mount - Kernel Configuration File System...
+[   26.988401] systemd[1]: modprobe@drm.service - Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+[   26.988428] systemd[1]: modprobe@efi_pstore.service - Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+[   26.988446] systemd[1]: modprobe@fuse.service - Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+[   26.989021] systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+[   26.989538] systemd[1]: Starting modprobe@loop.service - Load Kernel Module loop...
+[   26.989618] systemd[1]: systemd-fsck-root.service - File System Check on Root Device skipped, unmet condition check ConditionPathIsReadWrite=!/
+[   26.989642] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   26.990831] systemd[1]: Starting systemd-journald.service - Journal Service...
+[   26.991833] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[   26.992401] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[   26.992969] systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+[   26.993569] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[   26.995135] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[   26.995198] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[   26.995247] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[   26.995292] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[   26.995338] systemd[1]: Mounted tmp.mount - Temporary Directory /tmp.
+[   26.995493] systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[   26.996877] systemd[1]: Mounted sys-kernel-config.mount - Kernel Configuration File System.
+[   26.996930] systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[   26.997057] systemd[1]: run-vmblock\x2dfuse.mount - VMware vmblock fuse mount skipped, unmet condition check ConditionVirtualization=vmware
+[   26.997497] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[   26.998283] loop: module loaded
+[   26.998669] systemd[1]: modprobe@loop.service: Deactivated successfully.
+[   26.998780] systemd[1]: Finished modprobe@loop.service - Load Kernel Module loop.
+[   26.998958] systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[   26.999428] systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, unmet condition check ConditionNeedsUpdate=/etc
+[   26.999446] systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[   26.999857] systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[   27.000249] systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+[   27.002005] systemd-journald[306]: Collecting audit messages is disabled.
+[   27.003969] Asymmetric key parser 'pkcs8' registered
+[   27.006604] ppdev: user-space parallel port driver
+[   27.006608] lp: driver loaded but no devices found
+[   27.007078] systemd[1]: Finished systemd-random-seed.service - Load/Save OS Random Seed.
+[   27.014157] systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+[   27.014466] systemd[1]: systemd-sysusers.service - Create System Users skipped, no trigger condition checks were met.
+[   27.015295] systemd[1]: Starting systemd-journalctl.socket - Journal Log Access Socket...
+[   27.016240] systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+[   27.016660] systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+[   27.016949] systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+[   27.017032] systemd[1]: Listening on systemd-journalctl.socket - Journal Log Access Socket.
+[   27.017479] systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[   27.021912] systemd[1]: Finished lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.
+[   27.023155] systemd[1]: Finished keyboard-setup.service - Set the console keyboard layout.
+[   27.023361] systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+[   27.023616] systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 349 ((systemd-times))
+[   27.023886] systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+[   27.024100] systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+[   27.024497] systemd[1]: Mounting proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System...
+[   27.024507] systemd[1]: var-lib-machines.mount - Virtual Machine and Container Storage (Compatibility) skipped, unmet condition check ConditionPathExists=/var/lib/machines.raw
+[   27.024516] systemd[1]: Reached target machines.target - Virtual Machines and Containers.
+[   27.024559] systemd[1]: Listening on systemd-importd.socket - Disk Image Download Service Socket.
+[   27.024582] systemd[1]: systemd-repart.service - Repartition Root Disk skipped, no trigger condition checks were met.
+[   27.025110] systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+[   27.038033] systemd[1]: Mounted proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System.
+[   27.053180] systemd[1]: Started systemd-timesyncd.service - Network Time Synchronization.
+[   27.053253] systemd[1]: Reached target time-set.target - System Time Set.
+[   27.078905] systemd[1]: Started systemd-journald.service - Journal Service.
+[   27.096270] systemd-journald[306]: Received client request to flush runtime journal.
+[   27.096998] systemd-journald[306]: File /var/log/journal/734b6c2e91214121b157355fd4c4275b/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[   27.383943] ACPI: video: Video Device [VGA] (multi-head: yes  rom: no  post: no)
+[   27.385810] input: Video Bus as /devices/pci0000:00/0000:00:08.1/acpi.video_bus.0/input/input18
+[   27.454643] r8169 0000:10:00.0: enabling device (0000 -> 0003)
+[   27.467059] mousedev: PS/2 mouse device common for all mice
+[   27.467573] mc: Linux media interface: v0.10
+[   27.473221] r8169 0000:10:00.0 eth0: RTL8125B, 34:5a:60:66:6c:a1, XID 641, IRQ 114
+[   27.473225] r8169 0000:10:00.0 eth0: jumbo features [frames: 16362 bytes, tx checksumming: ko]
+[   27.507663] snd_hda_intel 0000:03:00.1: enabling device (0000 -> 0002)
+[   27.507771] snd_hda_intel 0000:03:00.1: Handle vga_switcheroo audio client
+[   27.507774] snd_hda_intel 0000:03:00.1: Force to non-snoop mode
+[   27.509043] snd_hda_intel 0000:18:00.1: enabling device (0000 -> 0002)
+[   27.509103] snd_hda_intel 0000:18:00.1: Handle vga_switcheroo audio client
+[   27.509147] snd_hda_intel 0000:18:00.6: enabling device (0000 -> 0002)
+[   27.527383] ccp 0000:18:00.2: enabling device (0000 -> 0002)
+[   27.527734] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   27.527830] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   27.527908] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   27.528855] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[   27.528857] cfg80211: failed to load regulatory.db
+[   27.535454] input: PC Speaker as /devices/platform/pcspkr/input/input19
+[   27.535694] Bluetooth: Core ver 2.22
+[   27.535709] NET: Registered PF_BLUETOOTH protocol family
+[   27.535710] Bluetooth: HCI device and connection manager initialized
+[   27.535716] Bluetooth: HCI socket layer initialized
+[   27.535718] Bluetooth: L2CAP socket layer initialized
+[   27.535721] Bluetooth: SCO socket layer initialized
+[   27.537487] piix4_smbus 0000:00:14.0: SMBus Host Controller at 0xb00, revision 0
+[   27.537489] piix4_smbus 0000:00:14.0: Using register 0x02 for SMBus port selection
+[   27.538714] ccp 0000:18:00.2: tee enabled
+[   27.538903] ccp 0000:18:00.2: psp enabled
+[   27.539118] i2c i2c-1: Successfully instantiated SPD at 0x51
+[   27.540383] i2c i2c-1: Successfully instantiated SPD at 0x53
+[   27.540475] piix4_smbus 0000:00:14.0: Auxiliary SMBus Host Controller at 0xb20
+[   27.540828] input: HDA ATI HDMI HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:01.1/0000:01:00.0/0000:02:00.0/0000:03:00.1/sound/card0/input20
+[   27.540851] input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:18:00.1/sound/card1/input24
+[   27.553106] input: HDA ATI HDMI HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:01.1/0000:01:00.0/0000:02:00.0/0000:03:00.1/sound/card0/input21
+[   27.553155] input: HDA ATI HDMI HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:01.1/0000:01:00.0/0000:02:00.0/0000:03:00.1/sound/card0/input22
+[   27.553210] input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:18:00.1/sound/card1/input25
+[   27.553258] input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:18:00.1/sound/card1/input26
+[   27.555528] sp5100_tco: SP5100/SB800 TCO WatchDog Timer Driver
+[   27.556945] sp5100-tco sp5100-tco: Using 0xfeb00000 for watchdog MMIO address
+[   27.557006] usbcore: registered new interface driver btusb
+[   27.557053] sp5100-tco sp5100-tco: initialized. heartbeat=60 sec (nowayout=0)
+[   27.559600] RAPL PMU: API unit is 2^-32 Joules, 2 fixed counters, 163840 ms ovfl timer
+[   27.559602] RAPL PMU: hw unit of domain package 2^-16 Joules
+[   27.559603] RAPL PMU: hw unit of domain core 2^-16 Joules
+[   27.571317] Bluetooth: hci0: HW/SW Version: 0x008a008a, Build Time: 20260724143815
+[   27.575706] EXT4-fs (nvme0n1p2): mounted filesystem e7ce1a28-8f9f-4bd9-b9f2-add73ddd5d87 r/w with ordered data mode. Quota mode: none.
+[   27.596610] input: HDA ATI HDMI HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:01.1/0000:01:00.0/0000:02:00.0/0000:03:00.1/sound/card0/input23
+[   27.596686] input: HD-Audio Generic HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:08.1/0000:18:00.1/sound/card1/input27
+[   27.615936] videodev: Linux video capture interface: v2.00
+[   27.625840] snd_hda_codec_alc662 hdaudioC2D0: autoconfig for ALC897: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:line
+[   27.625844] snd_hda_codec_alc662 hdaudioC2D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+[   27.625846] snd_hda_codec_alc662 hdaudioC2D0:    hp_outs=1 (0x1b/0x0/0x0/0x0/0x0)
+[   27.625848] snd_hda_codec_alc662 hdaudioC2D0:    mono: mono_out=0x0
+[   27.625849] snd_hda_codec_alc662 hdaudioC2D0:    inputs:
+[   27.625851] snd_hda_codec_alc662 hdaudioC2D0:      Rear Mic=0x18
+[   27.625853] snd_hda_codec_alc662 hdaudioC2D0:      Front Mic=0x19
+[   27.625854] snd_hda_codec_alc662 hdaudioC2D0:      Line=0x1a
+[   27.629043] logitech-djreceiver 0003:046D:C52B.0005: hiddev97,hidraw2: USB HID v1.11 Device [Logitech USB Receiver] on usb-0000:14:00.0-3/input2
+[   27.649236] input: HD-Audio Generic Rear Mic as /devices/pci0000:00/0000:00:08.1/0000:18:00.6/sound/card2/input28
+[   27.649281] input: HD-Audio Generic Front Mic as /devices/pci0000:00/0000:00:08.1/0000:18:00.6/sound/card2/input29
+[   27.649337] input: HD-Audio Generic Line as /devices/pci0000:00/0000:00:08.1/0000:18:00.6/sound/card2/input30
+[   27.649380] input: HD-Audio Generic Line Out as /devices/pci0000:00/0000:00:08.1/0000:18:00.6/sound/card2/input31
+[   27.649474] input: HD-Audio Generic Front Headphone as /devices/pci0000:00/0000:00:08.1/0000:18:00.6/sound/card2/input32
+[   27.683423] usb 3-2: Warning! Unlikely big volume step count (=6144), linear volume or wrong cval->res?
+[   27.683427] usb 3-2: [5] FU [Mic Capture Volume] ch = 1, val = 1536/7680/1
+[   27.697697] r8169 0000:10:00.0 enp16s0: renamed from eth0
+[   27.736760] input: Logitech Wireless Device PID:4094 Mouse as /devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:08.0/0000:0c:00.0/0000:0d:0c.0/0000:14:00.0/usb6/6-3/6-3:1.2/0003:046D:C52B.0005/0003:046D:4094.000A/input/input33
+[   27.737414] hid-generic 0003:046D:4094.000A: input,hidraw3: USB HID v1.11 Mouse [Logitech Wireless Device PID:4094] on usb-0000:14:00.0-3/input2:1
+[   27.750502] Bluetooth: hci0: Device setup in 188865 usecs
+[   27.750506] Bluetooth: hci0: HCI Enhanced Setup Synchronous Connection command is advertised, but not supported.
+[   27.851636] usb 8-12: 2:0: broken mixer GET_CUR (-16384/0/256 => 0)
+[   27.854809] usbcore: registered new interface driver snd-usb-audio
+[   28.030366] Bluetooth: hci0: AOSP extensions version v1.00
+[   28.030371] Bluetooth: hci0: AOSP quality report is supported
+[   30.036786] amdgpu: vga_switcheroo: detected switching method \_SB_.PCI0.GP17.VGA_.ATPX handle
+[   30.036988] amdgpu: ATPX version 1, functions 0x00000000
+[   30.042064] spd5118 1-0051: DDR5 temperature sensor: vendor 0x00:0xb3 revision 2.2
+[   30.043042] kvm_amd: TSC scaling supported
+[   30.043044] kvm_amd: Nested Virtualization enabled
+[   30.043045] kvm_amd: Nested Paging enabled
+[   30.043047] kvm_amd: LBR virtualization supported
+[   30.043049] kvm_amd: AVIC enabled
+[   30.043050] kvm_amd: x2AVIC enabled (max 512 vCPUs)
+[   30.043051] kvm_amd: Virtual GIF supported
+[   30.043052] kvm_amd: Virtual NMI enabled
+[   30.044772] mt7921e 0000:11:00.0: enabling device (0000 -> 0002)
+[   30.044967] uvcvideo 3-2:1.0: Found UVC 1.00 device Brio 101 (046d:094d)
+[   30.048010] spd5118 1-0053: DDR5 temperature sensor: vendor 0x00:0xb3 revision 2.2
+[   30.049336] amdgpu: Virtual CRAT table created for CPU
+[   30.049353] amdgpu: Topology: Add CPU node
+[   30.049523] amdgpu 0000:03:00.0: enabling device (0006 -> 0007)
+[   30.049563] amdgpu 0000:03:00.0: initializing kernel modesetting (IP DISCOVERY 0x1002:0x7550 0x1DA2:0xE489 0xC0).
+[   30.049574] amdgpu 0000:03:00.0: register mmio base: 0xDFC00000
+[   30.049576] amdgpu 0000:03:00.0: register mmio size: 524288
+[   30.052460] mt7921e 0000:11:00.0: ASIC revision: 79220010
+[   30.053995] amdgpu 0000:03:00.0: detected ip block number 0 <common_v1_0_0> (soc24_common)
+[   30.053998] amdgpu 0000:03:00.0: detected ip block number 1 <gmc_v12_0_0> (gmc_v12_0)
+[   30.053999] amdgpu 0000:03:00.0: detected ip block number 2 <ih_v7_0_0> (ih_v7_0)
+[   30.054001] amdgpu 0000:03:00.0: detected ip block number 3 <psp_v14_0_0> (psp)
+[   30.054003] amdgpu 0000:03:00.0: detected ip block number 4 <smu_v14_0_0> (smu)
+[   30.054004] amdgpu 0000:03:00.0: detected ip block number 5 <dce_v1_0_0> (dm)
+[   30.054006] amdgpu 0000:03:00.0: detected ip block number 6 <gfx_v12_0_0> (gfx_v12_0)
+[   30.054007] amdgpu 0000:03:00.0: detected ip block number 7 <sdma_v7_0_0> (sdma_v7_0)
+[   30.054009] amdgpu 0000:03:00.0: detected ip block number 8 <vcn_v5_0_0> (vcn_v5_0_0)
+[   30.054010] amdgpu 0000:03:00.0: detected ip block number 9 <jpeg_v5_0_0> (jpeg_v5_0_0)
+[   30.054012] amdgpu 0000:03:00.0: detected ip block number 10 <mes_v12_0_0> (mes_v12_0)
+[   30.054028] amdgpu 0000:03:00.0: Fetched VBIOS from VFCT
+[   30.054031] amdgpu 0000:03:00.0: [drm] ATOM BIOS: 113-1E4893U-N8J, build: 00142583, ver: 023.008.000.068.000001, 2025/03/06
+[   30.060381] input: Logitech M325 as /devices/pci0000:00/0000:00:02.1/0000:05:00.0/0000:06:08.0/0000:0c:00.0/0000:0d:0c.0/0000:14:00.0/usb6/6-3/6-3:1.2/0003:046D:C52B.0005/0003:046D:4094.000A/input/input37
+[   30.060442] logitech-hidpp-device 0003:046D:4094.000A: input,hidraw3: USB HID v1.11 Mouse [Logitech M325] on usb-0000:14:00.0-3/input2:1
+[   30.072734] audit: type=1400 audit(1796511772.936:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=2718 comm="apparmor_parser"
+[   30.073041] audit: type=1400 audit(1796511772.936:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="vscode" pid=2734 comm="apparmor_parser"
+[   30.073043] audit: type=1400 audit(1796511772.936:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=2726 comm="apparmor_parser"
+[   30.073044] audit: type=1400 audit(1796511772.936:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-checkns" pid=2729 comm="apparmor_parser"
+[   30.073045] audit: type=1400 audit(1796511772.936:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="chrome" pid=2732 comm="apparmor_parser"
+[   30.073046] audit: type=1400 audit(1796511772.936:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-run" pid=2730 comm="apparmor_parser"
+[   30.073062] audit: type=1400 audit(1796511772.936:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=2716 comm="apparmor_parser"
+[   30.073238] audit: type=1400 audit(1796511772.936:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=2720 comm="apparmor_parser"
+[   30.073314] audit: type=1400 audit(1796511772.936:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=2722 comm="apparmor_parser"
+[   30.073316] audit: type=1400 audit(1796511772.936:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="busybox" pid=2727 comm="apparmor_parser"
+[   30.084570] Console: switching to colour dummy device 80x25
+[   30.084667] usbcore: registered new interface driver uvcvideo
+[   30.086282] intel_rapl_common: Found RAPL domain package
+[   30.086284] intel_rapl_common: Found RAPL domain core
+[   30.095689] amdgpu 0000:03:00.0: vgaarb: deactivate vga console
+[   30.095693] amdgpu 0000:03:00.0: Trusted Memory Zone (TMZ) feature not supported
+[   30.095723] amdgpu 0000:03:00.0: MEM ECC is not presented.
+[   30.095724] amdgpu 0000:03:00.0: SRAM ECC is not presented.
+[   30.095761] amdgpu 0000:03:00.0: vm size is 262144 GB, 4 levels, block size is 9-bit, fragment size is 9-bit
+[   30.095768] amdgpu 0000:03:00.0: VRAM: 16304M 0x0000008000000000 - 0x00000083FAFFFFFF (16304M used)
+[   30.095770] amdgpu 0000:03:00.0: GART: 512M 0x0000000000000000 - 0x000000001FFFFFFF
+[   30.095780] amdgpu 0000:03:00.0: [drm] Detected VRAM RAM=16304M, BAR=16384M
+[   30.095781] amdgpu 0000:03:00.0: [drm] RAM width 256bits GDDR6
+[   30.095866] amd_atl: AMD Address Translation Library initialized
+[   30.095977] amdgpu 0000:03:00.0:  16304M of VRAM memory ready
+[   30.095979] amdgpu 0000:03:00.0:  15472M of GTT memory ready.
+[   30.095995] amdgpu 0000:03:00.0: [drm] GART: num cpu pages 131072, num gpu pages 131072
+[   30.096085] amdgpu 0000:03:00.0: [drm] PCIE GART of 512M enabled (table at 0x00000083DAB00000).
+[   30.096571] amdgpu 0000:03:00.0: [drm] Loading DMUB firmware via PSP: version=0x0A005000
+[   30.098772] amdgpu 0000:03:00.0: [VCN instance 0] Found VCN firmware Version ENC: 1.13 DEC: 9 VEP: 0 Revision: 33
+[   30.098822] amdgpu 0000:03:00.0: MES: vmid_mask_mmhub 0x0000ff00, vmid_mask_gfxhub 0x0000ff00
+[   30.098824] amdgpu 0000:03:00.0: MES: gfx_hqd_mask 0x000000fe, compute_hqd_mask 0x0000000c, sdma_hqd_mask 0x000000fc
+[   30.121959] RPC: Registered named UNIX socket transport module.
+[   30.121961] RPC: Registered udp transport module.
+[   30.121962] RPC: Registered tcp transport module.
+[   30.121963] RPC: Registered tcp-with-tls transport module.
+[   30.121964] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[   30.143425] mt7921e 0000:11:00.0: Loading firmware patch: mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin
+[   30.143973] mt7921e 0000:11:00.0: HW/SW Version: 0x8a108a10, Build Time: 20260724143257a
+[   30.158639] mt7921e 0000:11:00.0: WM Firmware Version: ____000000, Build Time: 20260724143402
+[   30.214518] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[   30.214520] Bluetooth: BNEP filters: protocol multicast
+[   30.214528] Bluetooth: BNEP socket layer initialized
+[   30.215555] Bluetooth: MGMT ver 1.23
+[   30.218122] NET: Registered PF_ALG protocol family
+[   30.236421] Bluetooth: hci0: HW/SW Version: 0x008a008a, Build Time: 20260724143815
+[   30.239463] zram: Added device: zram0
+[   30.243788] zram0: detected capacity change from 0 to 63375896
+[   30.249722] Adding 31687944k swap on /dev/zram0.  Priority:100 extents:1 across:31687944k SS
+[   30.251570] serial8250 serial8250: LSR safety check engaged!
+[   30.251898] serial8250 serial8250: LSR safety check engaged!
+[   30.321510] block nvme0n1: No UUID available providing old NGUID
+[   30.336526] amdgpu 0000:03:00.0: RAP: optional rap ta ucode is not available
+[   30.336528] amdgpu 0000:03:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+[   30.336557] amdgpu 0000:03:00.0: smu driver if version = 0x0000002e, smu fw if version = 0x00000033, smu fw program = 0, smu fw version = 0x00685000 (104.80.0)
+[   30.345423] Realtek Internal NBASE-T PHY r8169-0-1000:00: attached PHY driver (mii_bus:phy_addr=r8169-0-1000:00, irq=MAC)
+[   30.386105] amdgpu 0000:03:00.0: SMU is initialized successfully!
+[   30.386499] amdgpu 0000:03:00.0: [drm] Display Core v3.2.392 initialized on DCN 4.0.1
+[   30.386503] amdgpu 0000:03:00.0: [drm] DP-HDMI FRL PCON supported
+[   30.390723] amdgpu 0000:03:00.0: [drm] DMUB hardware initialized: version=0x0A005000
+[   30.411537] Bluetooth: hci0: Device setup in 182857 usecs
+[   30.411540] Bluetooth: hci0: HCI Enhanced Setup Synchronous Connection command is advertised, but not supported.
+[   30.462275] snd_hda_intel 0000:03:00.1: bound 0000:03:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[   30.463530] amdgpu 0000:03:00.0: [drm] DP-1: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.503544] r8169 0000:10:00.0 enp16s0: Link is Down
+[   30.609560] amdgpu 0000:03:00.0: [drm] DP-2: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.609649] amdgpu 0000:03:00.0: [drm] HDMI-A-1: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.622718] amdgpu 0000:03:00.0: [drm] HDMI-A-2: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.623100] amdgpu 0000:03:00.0: program CP_MES_CNTL : 0x4000000
+[   30.623103] amdgpu 0000:03:00.0: program CP_MES_CNTL : 0xc000000
+[   30.634298] kfd kfd: Allocated 3969056 bytes on gart
+[   30.634312] kfd kfd: Total number of KFD nodes to be created: 1
+[   30.634336] amdgpu: Virtual CRAT table created for GPU
+[   30.634574] amdgpu: Topology: Add GPU node [0x1002:0x7550]
+[   30.634575] kfd kfd: added device 1002:7550
+[   30.634582] amdgpu 0000:03:00.0: SE 4, SH per SE 2, CU per SH 8, active_cu_number 64
+[   30.634585] amdgpu 0000:03:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+[   30.634586] amdgpu 0000:03:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+[   30.634588] amdgpu 0000:03:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+[   30.634589] amdgpu 0000:03:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+[   30.634590] amdgpu 0000:03:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+[   30.634591] amdgpu 0000:03:00.0: ring sdma0 uses VM inv eng 9 on hub 0
+[   30.634592] amdgpu 0000:03:00.0: ring sdma1 uses VM inv eng 10 on hub 0
+[   30.634593] amdgpu 0000:03:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+[   30.634594] amdgpu 0000:03:00.0: ring jpeg_dec uses VM inv eng 1 on hub 8
+[   30.691436] amdgpu: HMM registered 16304MB device memory
+[   30.693544] Bluetooth: hci0: AOSP extensions version v1.00
+[   30.693548] Bluetooth: hci0: AOSP quality report is supported
+[   30.693690] amdgpu 0000:03:00.0: Using BACO for runtime pm
+[   30.694088] amdgpu 0000:03:00.0: [drm] Registered 4 planes with drm panic
+[   30.706422] [drm] Initialized amdgpu 3.64.0 for 0000:03:00.0 on minor 1
+[   30.723545] fbcon: amdgpudrmfb (fb0) is primary device
+[   30.723579] Console: switching to colour frame buffer device 240x67
+[   30.723583] amdgpu 0000:03:00.0: [drm] fb0: amdgpudrmfb frame buffer device
+[   30.723771] amdgpu 0000:18:00.0: enabling device (0006 -> 0007)
+[   30.723839] amdgpu 0000:18:00.0: initializing kernel modesetting (IP DISCOVERY 0x1002:0x164E 0x1462:0x7E16 0xCB).
+[   30.723856] amdgpu 0000:18:00.0: register mmio base: 0xDFB00000
+[   30.723857] amdgpu 0000:18:00.0: register mmio size: 524288
+[   30.725477] amdgpu 0000:18:00.0: detected ip block number 0 <common_v1_0_0> (nv_common)
+[   30.725480] amdgpu 0000:18:00.0: detected ip block number 1 <gmc_v10_0_0> (gmc_v10_0)
+[   30.725481] amdgpu 0000:18:00.0: detected ip block number 2 <ih_v5_0_0> (navi10_ih)
+[   30.725483] amdgpu 0000:18:00.0: detected ip block number 3 <psp_v13_0_0> (psp)
+[   30.725484] amdgpu 0000:18:00.0: detected ip block number 4 <smu_v13_0_0> (smu)
+[   30.725485] amdgpu 0000:18:00.0: detected ip block number 5 <dce_v1_0_0> (dm)
+[   30.725487] amdgpu 0000:18:00.0: detected ip block number 6 <gfx_v10_0_0> (gfx_v10_0)
+[   30.725488] amdgpu 0000:18:00.0: detected ip block number 7 <sdma_v5_2_0> (sdma_v5_2)
+[   30.725490] amdgpu 0000:18:00.0: detected ip block number 8 <vcn_v3_0_0> (vcn_v3_0)
+[   30.725491] amdgpu 0000:18:00.0: detected ip block number 9 <jpeg_v3_0_0> (jpeg_v3_0)
+[   30.725502] amdgpu 0000:18:00.0: Fetched VBIOS from VFCT
+[   30.725504] amdgpu 0000:18:00.0: [drm] ATOM BIOS: 102-RAPHAEL-008, build: 612127  , ver: 032.019.000.008.000000, 2022/09/26
+[   30.726939] [drm] pre_validate_dsc:1797 MST_DSC dsc precompute is not needed
+[   30.732551] amdgpu 0000:18:00.0: AMD-Vi: PerfOpt armed on IOMMU0
+[   30.732828] amdgpu 0000:18:00.0: Trusted Memory Zone (TMZ) feature disabled as experimental (default)
+[   30.732861] amdgpu 0000:18:00.0: vm size is 262144 GB, 4 levels, block size is 9-bit, fragment size is 9-bit
+[   30.732865] amdgpu 0000:18:00.0: VRAM: 512M 0x000000F400000000 - 0x000000F41FFFFFFF (512M used)
+[   30.732867] amdgpu 0000:18:00.0: GART: 1024M 0x0000000000000000 - 0x000000003FFFFFFF
+[   30.732872] amdgpu 0000:18:00.0: [drm] Detected VRAM RAM=512M, BAR=512M
+[   30.732874] amdgpu 0000:18:00.0: [drm] RAM width 128bits DDR5
+[   30.732932] amdgpu 0000:18:00.0:  512M of VRAM memory ready
+[   30.732934] amdgpu 0000:18:00.0:  15472M of GTT memory ready.
+[   30.732949] amdgpu 0000:18:00.0: [drm] GART: num cpu pages 262144, num gpu pages 262144
+[   30.733105] amdgpu 0000:18:00.0: [drm] PCIE GART of 1024M enabled (table at 0x000000F41FC00000).
+[   30.733377] amdgpu 0000:18:00.0: [drm] Loading DMUB firmware via PSP: version=0x05003700
+[   30.733681] amdgpu 0000:18:00.0: [drm] use_doorbell being set to: [true]
+[   30.733695] amdgpu 0000:18:00.0: [VCN instance 0] Found VCN firmware Version ENC: 1.33 DEC: 4 VEP: 0 Revision: 34
+[   30.755625] amdgpu 0000:18:00.0: reserve 0xa00000 from 0xf41e000000 for PSP TMR
+[   30.819416] amdgpu 0000:18:00.0: RAS: optional ras ta ucode is not available
+[   30.825128] amdgpu 0000:18:00.0: RAP: optional rap ta ucode is not available
+[   30.825130] amdgpu 0000:18:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+[   30.826554] amdgpu 0000:18:00.0: SMU is initialized successfully!
+[   30.826804] amdgpu 0000:18:00.0: [drm] Display Core v3.2.392 initialized on DCN 3.1.5
+[   30.826806] amdgpu 0000:18:00.0: [drm] DP-HDMI FRL PCON supported
+[   30.827532] amdgpu 0000:18:00.0: [drm] DMUB hardware initialized: version=0x05003700
+[   30.831222] snd_hda_intel 0000:18:00.1: bound 0000:18:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+[   30.832363] amdgpu 0000:18:00.0: [drm] HDMI-A-3: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.832449] amdgpu 0000:18:00.0: [drm] DP-3: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+[   30.832755] amdgpu 0000:18:00.0: kiq ring mec 2 pipe 1 q 0
+[   30.835755] kfd kfd: Allocated 3969056 bytes on gart
+[   30.835763] kfd kfd: Total number of KFD nodes to be created: 1
+[   30.835885] amdgpu: Virtual CRAT table created for GPU
+[   30.837474] amdgpu: Topology: Add GPU node [0x1002:0x164e]
+[   30.837476] kfd kfd: added device 1002:164e
+[   30.837483] amdgpu 0000:18:00.0: SE 1, SH per SE 1, CU per SH 2, active_cu_number 2
+[   30.837486] amdgpu 0000:18:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+[   30.837487] amdgpu 0000:18:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+[   30.837488] amdgpu 0000:18:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+[   30.837489] amdgpu 0000:18:00.0: ring comp_1.1.0 uses VM inv eng 5 on hub 0
+[   30.837490] amdgpu 0000:18:00.0: ring comp_1.2.0 uses VM inv eng 6 on hub 0
+[   30.837490] amdgpu 0000:18:00.0: ring comp_1.3.0 uses VM inv eng 7 on hub 0
+[   30.837491] amdgpu 0000:18:00.0: ring comp_1.0.1 uses VM inv eng 8 on hub 0
+[   30.837492] amdgpu 0000:18:00.0: ring comp_1.1.1 uses VM inv eng 9 on hub 0
+[   30.837493] amdgpu 0000:18:00.0: ring comp_1.2.1 uses VM inv eng 10 on hub 0
+[   30.837494] amdgpu 0000:18:00.0: ring comp_1.3.1 uses VM inv eng 11 on hub 0
+[   30.837495] amdgpu 0000:18:00.0: ring kiq_0.2.1.0 uses VM inv eng 12 on hub 0
+[   30.837496] amdgpu 0000:18:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+[   30.837497] amdgpu 0000:18:00.0: ring vcn_dec_0 uses VM inv eng 0 on hub 8
+[   30.837497] amdgpu 0000:18:00.0: ring vcn_enc_0.0 uses VM inv eng 1 on hub 8
+[   30.837498] amdgpu 0000:18:00.0: ring vcn_enc_0.1 uses VM inv eng 4 on hub 8
+[   30.837499] amdgpu 0000:18:00.0: ring jpeg_dec uses VM inv eng 5 on hub 8
+[   30.838576] amdgpu 0000:18:00.0: Runtime PM not available
+[   30.838946] amdgpu 0000:18:00.0: [drm] Registered 4 planes with drm panic
+[   30.838948] [drm] Initialized amdgpu 3.64.0 for 0000:18:00.0 on minor 0
+[   30.841783] amdgpu 0000:18:00.0: [drm] Cannot find any crtc or sizes
+[   33.485877] r8169 0000:10:00.0 enp16s0: Link is Up - 1Gbps/Full - flow control rx/tx
+[   35.779741] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   36.186421] r8169 0000:10:00.0: invalid VPD tag 0x00 (size 0) at offset 0; assume missing optional EEPROM
+[   36.636458] usb 3-2: reset high-speed USB device number 2 using xhci_hcd
+[   37.290144] Bluetooth: RFCOMM TTY layer initialized
+[   37.290149] Bluetooth: RFCOMM socket layer initialized
+[   37.290151] Bluetooth: RFCOMM ver 1.11
+[   46.908860] wlan0: authenticate with 7c:10:c9:7d:6d:ac (local address=d8:b3:2f:c4:18:ff)
+[   47.385233] wlan0: send auth to 7c:10:c9:7d:6d:ac (try 1/3)
+[   47.387302] wlan0: authenticated
+[   47.387421] wlan0: associate with 7c:10:c9:7d:6d:ac (try 1/3)
+[   47.402336] wlan0: RX AssocResp from 7c:10:c9:7d:6d:ac (capab=0x1011 status=0 aid=25)
+[   47.402343] wlan0: Ignore NSS change to invalid 4 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[   47.407720] systemd-journald[306]: File /var/log/journal/734b6c2e91214121b157355fd4c4275b/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+[   47.428917] wlan0: associated
+[   47.660054] wlan0: Ignore NSS change to invalid 4 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[   47.660058] wlan0: Limiting TX power to 23 (23 - 0) dBm as advertised by 7c:10:c9:7d:6d:ac
+[   49.533873] warning: `kdeconnectd' uses wireless extensions which will stop working for Wi-Fi 7 hardware; use nl80211
+[   51.350506] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=16753 DF PROTO=2 
+[   71.351869] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23763 DF PROTO=2 
+[   71.427410] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23763 DF PROTO=2 
+[   91.353182] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=32562 DF PROTO=2 
+[   91.390961] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=32562 DF PROTO=2 
+[  111.354534] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46191 DF PROTO=2 
+[  111.465991] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46191 DF PROTO=2 
+[  131.355850] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=57040 DF PROTO=2 
+[  131.429876] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=57040 DF PROTO=2 
+[  151.357144] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=63586 DF PROTO=2 
+[  151.398334] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=63586 DF PROTO=2 
+[  171.358527] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11818 DF PROTO=2 
+[  171.468395] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11818 DF PROTO=2 
+[  191.359857] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=22932 DF PROTO=2 
+[  191.437648] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=22932 DF PROTO=2 
+[  211.361181] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26416 DF PROTO=2 
+[  211.410824] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26416 DF PROTO=2 
+[  228.751815] clocksource: Watchdog remote CPU 4 read timed out
+[  231.362497] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28607 DF PROTO=2 
+[  231.476069] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28607 DF PROTO=2 
+[  251.363820] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=29889 DF PROTO=2 
+[  271.365160] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=40583 DF PROTO=2 
+[  291.366532] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46043 DF PROTO=2 
+[  311.367875] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=62342 DF PROTO=2 
+[  331.369168] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=10432 DF PROTO=2 
+[  351.370591] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11831 DF PROTO=2 
+[  371.371855] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=24883 DF PROTO=2 
+[  380.938741] kauditd_printk_skb: 129 callbacks suppressed
+[  380.938743] audit: type=1400 audit(1796512123.907:141): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=9444 comm="apparmor_parser"
+[  380.938959] audit: type=1400 audit(1796512123.907:142): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=9444 comm="apparmor_parser"
+[  381.003699] audit: type=1400 audit(1796512123.972:143): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=9447 comm="apparmor_parser"
+[  381.009680] audit: type=1400 audit(1796512123.978:144): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=9447 comm="apparmor_parser"
+[  381.070220] audit: type=1400 audit(1796512124.038:145): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=9451 comm="apparmor_parser"
+[  381.074683] audit: type=1400 audit(1796512124.043:146): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=9451 comm="apparmor_parser"
+[  381.136454] audit: type=1400 audit(1796512124.104:147): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=9455 comm="apparmor_parser"
+[  381.139672] audit: type=1400 audit(1796512124.108:148): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=9455 comm="apparmor_parser"
+[  381.201020] audit: type=1400 audit(1796512124.169:149): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=9459 comm="apparmor_parser"
+[  381.201222] audit: type=1400 audit(1796512124.169:150): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=9459 comm="apparmor_parser"
+[  381.218890] tun: Universal TUN/TAP device driver, 1.6
+[  381.219306] virbr0: port 1(vnet0) entered blocking state
+[  381.219308] virbr0: port 1(vnet0) entered disabled state
+[  381.219313] vnet0: entered allmulticast mode
+[  381.219347] vnet0: entered promiscuous mode
+[  381.219438] virbr0: port 1(vnet0) entered blocking state
+[  381.219441] virbr0: port 1(vnet0) entered listening state
+[  383.246367] virbr0: port 1(vnet0) entered learning state
+[  385.294277] virbr0: port 1(vnet0) entered forwarding state
+[  385.294282] virbr0: topology change detected, propagating
+[  391.373120] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=34290 DF PROTO=2 
+[  411.374515] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46408 DF PROTO=2 
+[  431.375852] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=48301 DF PROTO=2 
+[  451.377160] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=63421 DF PROTO=2 
+[  471.378515] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=17841 DF PROTO=2 
+[  491.379855] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=21431 DF PROTO=2 
+[  511.381209] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=37515 DF PROTO=2 
+[  531.382492] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=48937 DF PROTO=2 
+[  551.383852] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=51745 DF PROTO=2 
+[  571.253431] virbr0: port 1(vnet0) entered disabled state
+[  571.253582] vnet0 (unregistering): left allmulticast mode
+[  571.253586] vnet0 (unregistering): left promiscuous mode
+[  571.253588] virbr0: port 1(vnet0) entered disabled state
+[  571.385232] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=61643 DF PROTO=2 
+[  572.901780] kauditd_printk_skb: 20 callbacks suppressed
+[  572.901783] audit: type=1400 audit(1796512315.873:171): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=10179 comm="apparmor_parser"
+[  591.386524] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=10943 DF PROTO=2 
+[  611.387900] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=14553 DF PROTO=2 
+[  623.558144] audit: type=1400 audit(1796512366.524:172): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11332 comm="apparmor_parser"
+[  623.558364] audit: type=1400 audit(1796512366.524:173): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=11332 comm="apparmor_parser"
+[  623.620904] audit: type=1400 audit(1796512366.587:174): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11335 comm="apparmor_parser"
+[  623.629610] audit: type=1400 audit(1796512366.596:175): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=11335 comm="apparmor_parser"
+[  623.690810] audit: type=1400 audit(1796512366.657:176): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11339 comm="apparmor_parser"
+[  623.694637] audit: type=1400 audit(1796512366.661:177): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=11339 comm="apparmor_parser"
+[  623.755729] audit: type=1400 audit(1796512366.722:178): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11343 comm="apparmor_parser"
+[  623.759597] audit: type=1400 audit(1796512366.726:179): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=11343 comm="apparmor_parser"
+[  623.819544] audit: type=1400 audit(1796512366.786:180): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11347 comm="apparmor_parser"
+[  623.819750] audit: type=1400 audit(1796512366.786:181): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=11347 comm="apparmor_parser"
+[  623.830145] virbr0: port 1(vnet1) entered blocking state
+[  623.830148] virbr0: port 1(vnet1) entered disabled state
+[  623.830151] vnet1: entered allmulticast mode
+[  623.830182] vnet1: entered promiscuous mode
+[  623.830251] virbr0: port 1(vnet1) entered blocking state
+[  623.830253] virbr0: port 1(vnet1) entered listening state
+[  625.872531] virbr0: port 1(vnet1) entered learning state
+[  627.920678] virbr0: port 1(vnet1) entered forwarding state
+[  627.920682] virbr0: topology change detected, propagating
+[  631.389239] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=21103 DF PROTO=2 
+[  638.640474] virbr0: port 1(vnet1) entered disabled state
+[  638.640694] vnet1 (unregistering): left allmulticast mode
+[  638.640697] vnet1 (unregistering): left promiscuous mode
+[  638.640700] virbr0: port 1(vnet1) entered disabled state
+[  640.074974] kauditd_printk_skb: 20 callbacks suppressed
+[  640.074976] audit: type=1400 audit(1796512383.040:202): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=11535 comm="apparmor_parser"
+[  651.390557] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=39083 DF PROTO=2 
+[  671.391835] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=50141 DF PROTO=2 
+[  691.393240] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=60562 DF PROTO=2 
+[  711.394488] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=14309 DF PROTO=2 
+[  731.395902] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=30354 DF PROTO=2 
+[  751.397230] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=33603 DF PROTO=2 
+[  771.398573] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=44281 DF PROTO=2 
+[  791.399903] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=56684 DF PROTO=2 
+[  811.401248] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=64124 DF PROTO=2 
+[  816.017055] audit: type=1400 audit(1796512558.978:203): apparmor="ALLOWED" operation="open" class="file" info="Failed name lookup - disconnected path" error=-13 profile="plasmashell" name=".flatpak-info" pid=4673 comm="plasmashell" requested_mask="r" denied_mask="r" fsuid=1000 ouid=1000
+[  831.402567] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=9106 DF PROTO=2 
+[  851.403911] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=15474 DF PROTO=2 
+[  871.405233] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26078 DF PROTO=2 
+[  891.406580] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=37239 DF PROTO=2 
+[  909.793940] wlan0: deauthenticating from 7c:10:c9:7d:6d:ac by local choice (Reason: 3=DEAUTH_LEAVING)
+[  909.795400] r8169 0000:10:00.0 enp16s0: Link is Down
+[  910.320506] PM: suspend entry (deep)
+[  910.323663] Filesystems sync: 0.003 seconds
+[  910.324650] Freezing user space processes
+[  910.325894] Freezing user space processes completed (elapsed 0.001 seconds)
+[  910.325895] OOM killer disabled.
+[  910.325896] Freezing remaining freezable tasks
+[  910.326911] Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+[  910.326936] printk: Suspending console(s) (use no_console_suspend to debug)
+[  910.409629] queueing ieee80211 work while going to suspend
+[  910.476768] amdgpu 0000:03:00.0: MODE1 reset
+[  910.477080] amdgpu 0000:03:00.0: GPU mode1 reset
+[  910.477447] amdgpu 0000:03:00.0: GPU smu mode1 reset
+[  911.559857] ACPI: PM: Preparing to enter system sleep state S3
+[  911.866287] ACPI: PM: Saving platform NVS memory
+[  911.866495] Disabling non-boot CPUs ...
+[  911.868408] smpboot: CPU 15 is now offline
+[  911.870625] smpboot: CPU 14 is now offline
+[  911.872880] smpboot: CPU 13 is now offline
+[  911.875038] smpboot: CPU 12 is now offline
+[  911.877173] smpboot: CPU 11 is now offline
+[  911.879327] smpboot: CPU 10 is now offline
+[  911.881488] smpboot: CPU 9 is now offline
+[  911.883676] smpboot: CPU 8 is now offline
+[  911.884230] Spectre V2 : Update user space SMT mitigation: STIBP off
+[  911.885810] smpboot: CPU 7 is now offline
+[  911.888006] smpboot: CPU 6 is now offline
+[  911.890086] smpboot: CPU 5 is now offline
+[  911.892186] smpboot: CPU 4 is now offline
+[  911.894231] smpboot: CPU 3 is now offline
+[  911.896315] smpboot: CPU 2 is now offline
+[  911.898367] smpboot: CPU 1 is now offline
+[  911.899186] ACPI: PM: Low-level resume complete
+[  911.899205] ACPI: PM: Restoring platform NVS memory
+[  911.963418] AMD-Vi: Virtual APIC enabled
+[  911.978284] AMD-Vi: Virtual APIC enabled
+[  911.978293] LVT offset 0 assigned for vector 0x400
+[  911.978797] Enabling non-boot CPUs ...
+[  911.978845] smpboot: Booting Node 0 Processor 1 APIC 0x2
+[  911.981764] CPU1 is up
+[  911.981792] smpboot: Booting Node 0 Processor 2 APIC 0x4
+[  911.984437] CPU2 is up
+[  911.984480] smpboot: Booting Node 0 Processor 3 APIC 0x6
+[  911.987136] CPU3 is up
+[  911.987166] smpboot: Booting Node 0 Processor 4 APIC 0x8
+[  911.989825] CPU4 is up
+[  911.989848] smpboot: Booting Node 0 Processor 5 APIC 0xa
+[  911.992530] CPU5 is up
+[  911.992556] smpboot: Booting Node 0 Processor 6 APIC 0xc
+[  911.995245] CPU6 is up
+[  911.995270] smpboot: Booting Node 0 Processor 7 APIC 0xe
+[  911.997976] CPU7 is up
+[  911.998003] smpboot: Booting Node 0 Processor 8 APIC 0x1
+[  912.000768] Spectre V2 : Update user space SMT mitigation: STIBP always-on
+[  912.000788] CPU8 is up
+[  912.000812] smpboot: Booting Node 0 Processor 9 APIC 0x3
+[  912.002954] Spurious APIC interrupt (vector 0xFF) on CPU#9, should never happen.
+[  912.003623] CPU9 is up
+[  912.003663] smpboot: Booting Node 0 Processor 10 APIC 0x5
+[  912.005779] Spurious APIC interrupt (vector 0xFF) on CPU#10, should never happen.
+[  912.006447] CPU10 is up
+[  912.006477] smpboot: Booting Node 0 Processor 11 APIC 0x7
+[  912.008588] Spurious APIC interrupt (vector 0xFF) on CPU#11, should never happen.
+[  912.009219] CPU11 is up
+[  912.009245] smpboot: Booting Node 0 Processor 12 APIC 0x9
+[  912.011361] Spurious APIC interrupt (vector 0xFF) on CPU#12, should never happen.
+[  912.011988] CPU12 is up
+[  912.012010] smpboot: Booting Node 0 Processor 13 APIC 0xb
+[  912.014124] Spurious APIC interrupt (vector 0xFF) on CPU#13, should never happen.
+[  912.014765] CPU13 is up
+[  912.014788] smpboot: Booting Node 0 Processor 14 APIC 0xd
+[  912.016901] Spurious APIC interrupt (vector 0xFF) on CPU#14, should never happen.
+[  912.017577] CPU14 is up
+[  912.017604] smpboot: Booting Node 0 Processor 15 APIC 0xf
+[  912.019719] Spurious APIC interrupt (vector 0xFF) on CPU#15, should never happen.
+[  912.020407] CPU15 is up
+[  912.021835] ACPI: PM: Waking up from system sleep state S3
+[  912.414516] pcieport 0000:00:02.1: PME: Spurious native interrupt!
+[  912.414523] pcieport 0000:00:02.1: PME: Spurious native interrupt!
+[  912.414954] amdgpu 0000:18:00.0: [drm] PCIE GART of 1024M enabled (table at 0x000000F41FC00000).
+[  912.414971] amdgpu 0000:18:00.0: PSP is resuming...
+[  912.436445] amdgpu 0000:18:00.0: reserve 0xa00000 from 0xf41e000000 for PSP TMR
+[  912.440906] nvme nvme0: 16/0/0 default/read/poll queues
+[  912.499890] amdgpu 0000:18:00.0: RAS: optional ras ta ucode is not available
+[  912.505584] amdgpu 0000:18:00.0: RAP: optional rap ta ucode is not available
+[  912.505586] amdgpu 0000:18:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+[  912.505587] amdgpu 0000:18:00.0: SMU is resuming...
+[  912.507118] amdgpu 0000:18:00.0: SMU is resumed successfully!
+[  912.507238] amdgpu 0000:18:00.0: kiq ring mec 2 pipe 1 q 0
+[  912.510196] amdgpu 0000:18:00.0: [drm] DMUB hardware initialized: version=0x05003700
+[  912.513613] amdgpu 0000:18:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+[  912.513615] amdgpu 0000:18:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+[  912.513616] amdgpu 0000:18:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+[  912.513616] amdgpu 0000:18:00.0: ring comp_1.1.0 uses VM inv eng 5 on hub 0
+[  912.513617] amdgpu 0000:18:00.0: ring comp_1.2.0 uses VM inv eng 6 on hub 0
+[  912.513618] amdgpu 0000:18:00.0: ring comp_1.3.0 uses VM inv eng 7 on hub 0
+[  912.513619] amdgpu 0000:18:00.0: ring comp_1.0.1 uses VM inv eng 8 on hub 0
+[  912.513619] amdgpu 0000:18:00.0: ring comp_1.1.1 uses VM inv eng 9 on hub 0
+[  912.513620] amdgpu 0000:18:00.0: ring comp_1.2.1 uses VM inv eng 10 on hub 0
+[  912.513621] amdgpu 0000:18:00.0: ring comp_1.3.1 uses VM inv eng 11 on hub 0
+[  912.513622] amdgpu 0000:18:00.0: ring kiq_0.2.1.0 uses VM inv eng 12 on hub 0
+[  912.513623] amdgpu 0000:18:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+[  912.513623] amdgpu 0000:18:00.0: ring vcn_dec_0 uses VM inv eng 0 on hub 8
+[  912.513624] amdgpu 0000:18:00.0: ring vcn_enc_0.0 uses VM inv eng 1 on hub 8
+[  912.513625] amdgpu 0000:18:00.0: ring vcn_enc_0.1 uses VM inv eng 4 on hub 8
+[  912.513626] amdgpu 0000:18:00.0: ring jpeg_dec uses VM inv eng 5 on hub 8
+[  912.515684] amdgpu 0000:18:00.0: [drm] Cannot find any crtc or sizes
+[  912.515692] amdgpu 0000:18:00.0: [drm] Cannot find any crtc or sizes
+[  912.516614] amdgpu 0000:03:00.0: [drm] PCIE GART of 512M enabled (table at 0x00000083DAB00000).
+[  912.516635] amdgpu 0000:03:00.0: PSP is resuming...
+[  912.721739] ata9: SATA link down (SStatus 0 SControl 300)
+[  912.721759] ata7: SATA link down (SStatus 0 SControl 300)
+[  912.721774] ata10: SATA link down (SStatus 0 SControl 300)
+[  912.721791] ata8: SATA link down (SStatus 0 SControl 300)
+[  912.729780] ata2: SATA link down (SStatus 0 SControl 330)
+[  912.729804] ata4: SATA link down (SStatus 0 SControl 330)
+[  912.729828] ata3: SATA link down (SStatus 0 SControl 330)
+[  912.729853] ata1: SATA link down (SStatus 0 SControl 330)
+[  912.751204] amdgpu 0000:03:00.0: RAP: optional rap ta ucode is not available
+[  912.751205] amdgpu 0000:03:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+[  912.751206] amdgpu 0000:03:00.0: SMU is resuming...
+[  912.779520] amdgpu 0000:03:00.0: SMU is resumed successfully!
+[  912.779702] amdgpu 0000:03:00.0: program CP_MES_CNTL : 0x4000000
+[  912.779705] amdgpu 0000:03:00.0: program CP_MES_CNTL : 0xc000000
+[  912.791984] amdgpu 0000:03:00.0: [drm] DMUB hardware initialized: version=0x0A005000
+[  912.954762] amdgpu 0000:03:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+[  912.954765] amdgpu 0000:03:00.0: ring comp_1.0.0 uses VM inv eng 1 on hub 0
+[  912.954766] amdgpu 0000:03:00.0: ring comp_1.1.0 uses VM inv eng 4 on hub 0
+[  912.954767] amdgpu 0000:03:00.0: ring comp_1.0.1 uses VM inv eng 7 on hub 0
+[  912.954768] amdgpu 0000:03:00.0: ring comp_1.1.1 uses VM inv eng 8 on hub 0
+[  912.954769] amdgpu 0000:03:00.0: ring sdma0 uses VM inv eng 9 on hub 0
+[  912.954770] amdgpu 0000:03:00.0: ring sdma1 uses VM inv eng 10 on hub 0
+[  912.954771] amdgpu 0000:03:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+[  912.954772] amdgpu 0000:03:00.0: ring jpeg_dec uses VM inv eng 1 on hub 8
+[  912.966013] OOM killer enabled.
+[  912.966014] Restarting tasks: Starting
+[  912.966630] Restarting tasks: Done
+[  912.966637] efivarfs: resyncing variable state
+[  912.969122] efivarfs: finished resyncing variable state
+[  912.969200] random: crng reseeded on system resumption
+[  912.972632] PM: suspend exit
+[  913.015481] Realtek Internal NBASE-T PHY r8169-0-1000:00: attached PHY driver (mii_bus:phy_addr=r8169-0-1000:00, irq=MAC)
+[  913.119958] pci_bus 0000:06: Allocating resources
+[  913.134637] r8169 0000:10:00.0 enp16s0: Link is Down
+[  913.188215] pci_bus 0000:06: Allocating resources
+[  916.077179] r8169 0000:10:00.0 enp16s0: Link is Up - 1Gbps/Full - flow control rx/tx
+[  918.740798] wlan0: authenticate with 7c:10:c9:7d:6d:ac (local address=d8:b3:2f:c4:18:ff)
+[  918.756603] wlan0: send auth to 7c:10:c9:7d:6d:ac (try 1/3)
+[  918.759103] wlan0: authenticated
+[  918.759408] wlan0: associate with 7c:10:c9:7d:6d:ac (try 1/3)
+[  918.774213] wlan0: RX AssocResp from 7c:10:c9:7d:6d:ac (capab=0x1011 status=0 aid=11)
+[  918.774218] wlan0: Ignore NSS change to invalid 4 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[  918.800421] wlan0: associated
+[  918.800454] wlan0: Ignore NSS change to invalid 4 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[  918.800456] wlan0: Limiting TX power to 23 (23 - 0) dBm as advertised by 7c:10:c9:7d:6d:ac
+[  920.922223] amdgpu 0000:03:00.0: VM memory stats for proc kscreenlocker_g(12016) task kscreenloc:cs0(11973) is non-zero when fini
+[  929.133925] wlan0: Ignore NSS change to invalid 3 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[  934.276328] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28762 DF PROTO=2 
+[  934.361103] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28762 DF PROTO=2 
+[  937.420272] [UFW BLOCK] IN=enp16s0 OUT= MAC= SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[  937.420371] [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[  937.420476] [UFW BLOCK] IN=enp16s0 OUT= MAC= SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[  937.420565] [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[  937.420961] [UFW BLOCK] IN=enp16s0 OUT= MAC=33:33:00:00:00:01:d8:b3:2f:c4:18:ff:86:dd SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[  937.421316] [UFW BLOCK] IN=enp16s0 OUT= MAC=33:33:00:00:00:01:d8:b3:2f:c4:18:ff:86:dd SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[  937.466167] [UFW BLOCK] IN=enp16s0 OUT= MAC=34:5a:60:66:6c:a1:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=370004 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[  939.477031] [UFW BLOCK] IN=enp16s0 OUT= MAC=34:5a:60:66:6c:a1:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=370004 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[  940.422366] [UFW BLOCK] IN=enp16s0 OUT= MAC= SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[  940.422472] [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[  954.278655] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=45448 DF PROTO=2 
+[  958.483427] [UFW BLOCK] IN=enp16s0 OUT= MAC=34:5a:60:66:6c:a1:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=72286 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[  974.280965] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=59109 DF PROTO=2 
+[  989.346077] wlan0: Ignore NSS change to invalid 3 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[  989.441835] wlan0: AP 7c:10:c9:7d:6d:ac changed bandwidth in beacon, new used config is 5240.000 MHz, width 5 (5250.000/0 MHz)
+[  989.960859] wlan0: Ignore NSS change to invalid 4 in VHT opmode notif from 7c:10:c9:7d:6d:ac
+[  994.283315] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=61295 DF PROTO=2 
+[ 1014.285668] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=10054 DF PROTO=2 
+[ 1034.288014] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=14460 DF PROTO=2 
+[ 1054.290320] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23151 DF PROTO=2 
+[ 1074.292616] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=43035 DF PROTO=2 
+[ 1094.293970] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=54555 DF PROTO=2 
+[ 1114.296304] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=60510 DF PROTO=2 
+[ 1134.298640] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=9005 DF PROTO=2 
+[ 1147.172409] audit: type=1400 audit(1796518127.197:204): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=14586 comm="apparmor_parser"
+[ 1147.172625] audit: type=1400 audit(1796518127.197:205): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=14586 comm="apparmor_parser"
+[ 1147.226514] audit: type=1400 audit(1796518127.251:206): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=14589 comm="apparmor_parser"
+[ 1147.237543] audit: type=1400 audit(1796518127.262:207): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=14589 comm="apparmor_parser"
+[ 1147.292704] audit: type=1400 audit(1796518127.317:208): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=14593 comm="apparmor_parser"
+[ 1147.300580] audit: type=1400 audit(1796518127.325:209): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=14593 comm="apparmor_parser"
+[ 1147.357134] audit: type=1400 audit(1796518127.381:210): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=14597 comm="apparmor_parser"
+[ 1147.357340] audit: type=1400 audit(1796518127.382:211): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=14597 comm="apparmor_parser"
+[ 1147.434311] audit: type=1400 audit(1796518127.458:212): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=14605 comm="apparmor_parser"
+[ 1147.438640] audit: type=1400 audit(1796518127.463:213): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=14605 comm="apparmor_parser"
+[ 1154.300973] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=17845 DF PROTO=2 
+[ 1174.303286] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=31052 DF PROTO=2 
+[ 1194.305634] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=44843 DF PROTO=2 
+[ 1211.572338] audit: type=1400 audit(1796518191.598:214): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15326 comm="apparmor_parser"
+[ 1214.307958] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=55217 DF PROTO=2 
+[ 1234.310277] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=797 DF PROTO=2 
+[ 1251.004513] audit: type=1400 audit(1796518231.031:215): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15478 comm="apparmor_parser"
+[ 1251.004735] audit: type=1400 audit(1796518231.031:216): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=15478 comm="apparmor_parser"
+[ 1251.063861] audit: type=1400 audit(1796518231.090:217): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15481 comm="apparmor_parser"
+[ 1251.067368] audit: type=1400 audit(1796518231.094:218): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=15481 comm="apparmor_parser"
+[ 1251.126877] audit: type=1400 audit(1796518231.153:219): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15485 comm="apparmor_parser"
+[ 1251.130424] audit: type=1400 audit(1796518231.157:220): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=15485 comm="apparmor_parser"
+[ 1251.190374] audit: type=1400 audit(1796518231.217:221): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15489 comm="apparmor_parser"
+[ 1251.190577] audit: type=1400 audit(1796518231.217:222): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=15489 comm="apparmor_parser"
+[ 1251.268089] audit: type=1400 audit(1796518231.294:223): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15497 comm="apparmor_parser"
+[ 1251.271321] audit: type=1400 audit(1796518231.298:224): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=15497 comm="apparmor_parser"
+[ 1254.312612] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=20361 DF PROTO=2 
+[ 1274.314916] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=24271 DF PROTO=2 
+[ 1294.317255] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=29305 DF PROTO=2 
+[ 1314.319566] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=41706 DF PROTO=2 
+[ 1334.321925] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=57641 DF PROTO=2 
+[ 1339.870278] kauditd_printk_skb: 1 callbacks suppressed
+[ 1339.870280] audit: type=1400 audit(1796518319.899:226): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=15690 comm="apparmor_parser"
+[ 1354.324214] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=2173 DF PROTO=2 
+[ 1374.327550] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=12871 DF PROTO=2 
+[ 1394.329864] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28908 DF PROTO=2 
+[ 1414.332196] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=33307 DF PROTO=2 
+[ 1417.667117] audit: type=1400 audit(1796518397.697:227): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16197 comm="apparmor_parser"
+[ 1417.667338] audit: type=1400 audit(1796518397.697:228): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16197 comm="apparmor_parser"
+[ 1417.725793] audit: type=1400 audit(1796518397.756:229): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16200 comm="apparmor_parser"
+[ 1417.730721] audit: type=1400 audit(1796518397.761:230): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16200 comm="apparmor_parser"
+[ 1417.790111] audit: type=1400 audit(1796518397.820:231): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16204 comm="apparmor_parser"
+[ 1417.793725] audit: type=1400 audit(1796518397.824:232): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16204 comm="apparmor_parser"
+[ 1417.853040] audit: type=1400 audit(1796518397.883:233): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16208 comm="apparmor_parser"
+[ 1417.853245] audit: type=1400 audit(1796518397.883:234): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16208 comm="apparmor_parser"
+[ 1417.929223] audit: type=1400 audit(1796518397.959:235): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16216 comm="apparmor_parser"
+[ 1417.932719] audit: type=1400 audit(1796518397.963:236): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16216 comm="apparmor_parser"
+[ 1434.334544] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=34519 DF PROTO=2 
+[ 1453.824197] kauditd_printk_skb: 2 callbacks suppressed
+[ 1453.824199] audit: type=1400 audit(1796518434.310:239): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16809 comm="apparmor_parser"
+[ 1453.824418] audit: type=1400 audit(1796518434.310:240): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16809 comm="apparmor_parser"
+[ 1453.883181] audit: type=1400 audit(1796518434.369:241): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16812 comm="apparmor_parser"
+[ 1453.887929] audit: type=1400 audit(1796518434.374:242): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16812 comm="apparmor_parser"
+[ 1453.946706] audit: type=1400 audit(1796518434.433:243): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16816 comm="apparmor_parser"
+[ 1453.950906] audit: type=1400 audit(1796518434.437:244): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16816 comm="apparmor_parser"
+[ 1454.011109] audit: type=1400 audit(1796518434.497:245): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16820 comm="apparmor_parser"
+[ 1454.011314] audit: type=1400 audit(1796518434.497:246): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16820 comm="apparmor_parser"
+[ 1454.092619] audit: type=1400 audit(1796518434.578:247): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=16828 comm="apparmor_parser"
+[ 1454.096909] audit: type=1400 audit(1796518434.583:248): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=16828 comm="apparmor_parser"
+[ 1454.336860] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=36655 DF PROTO=2 
+[ 1474.339175] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=45907 DF PROTO=2 
+[ 1494.341482] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=48597 DF PROTO=2 
+[ 1514.342822] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=58635 DF PROTO=2 
+[ 1534.345144] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=62470 DF PROTO=2 
+[ 1543.915588] kauditd_printk_skb: 2 callbacks suppressed
+[ 1543.915590] audit: type=1400 audit(1796518524.401:251): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17420 comm="apparmor_parser"
+[ 1543.915811] audit: type=1400 audit(1796518524.401:252): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=17420 comm="apparmor_parser"
+[ 1543.974628] audit: type=1400 audit(1796518524.460:253): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17423 comm="apparmor_parser"
+[ 1543.987708] audit: type=1400 audit(1796518524.473:254): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=17423 comm="apparmor_parser"
+[ 1544.046464] audit: type=1400 audit(1796518524.531:255): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17427 comm="apparmor_parser"
+[ 1544.049697] audit: type=1400 audit(1796518524.535:256): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=17427 comm="apparmor_parser"
+[ 1544.109942] audit: type=1400 audit(1796518524.595:257): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17431 comm="apparmor_parser"
+[ 1544.110157] audit: type=1400 audit(1796518524.595:258): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=17431 comm="apparmor_parser"
+[ 1544.190026] audit: type=1400 audit(1796518524.675:259): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17439 comm="apparmor_parser"
+[ 1544.193748] audit: type=1400 audit(1796518524.679:260): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=17439 comm="apparmor_parser"
+[ 1554.347499] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=8273 DF PROTO=2 
+[ 1557.830176] kauditd_printk_skb: 1 callbacks suppressed
+[ 1557.830178] audit: type=1400 audit(1796518538.315:262): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=17526 comm="apparmor_parser"
+[ 1574.349813] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=10599 DF PROTO=2 
+[ 1594.352153] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26393 DF PROTO=2 
+[ 1614.354462] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=38080 DF PROTO=2 
+[ 1624.852610] amdgpu 0000:18:00.0: VM memory stats for proc virt-manager(17505) task python3:cs0(16962) is non-zero when fini
+[ 1634.356789] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=41186 DF PROTO=2 
+[ 1654.359121] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=51253 DF PROTO=2 
+[ 1659.098567] audit: type=1400 audit(1796518639.582:263): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18024 comm="apparmor_parser"
+[ 1659.098794] audit: type=1400 audit(1796518639.583:264): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18024 comm="apparmor_parser"
+[ 1659.157754] audit: type=1400 audit(1796518639.642:265): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18027 comm="apparmor_parser"
+[ 1659.166836] audit: type=1400 audit(1796518639.651:266): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18027 comm="apparmor_parser"
+[ 1659.225999] audit: type=1400 audit(1796518639.710:267): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18031 comm="apparmor_parser"
+[ 1659.230882] audit: type=1400 audit(1796518639.715:268): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18031 comm="apparmor_parser"
+[ 1659.290036] audit: type=1400 audit(1796518639.774:269): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18035 comm="apparmor_parser"
+[ 1659.290247] audit: type=1400 audit(1796518639.774:270): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18035 comm="apparmor_parser"
+[ 1659.365887] audit: type=1400 audit(1796518639.850:271): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18043 comm="apparmor_parser"
+[ 1659.374800] audit: type=1400 audit(1796518639.859:272): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18043 comm="apparmor_parser"
+[ 1674.361459] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=3726 DF PROTO=2 
+[ 1677.863705] kauditd_printk_skb: 1 callbacks suppressed
+[ 1677.863707] audit: type=1400 audit(1796518658.347:274): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18129 comm="apparmor_parser"
+[ 1683.552996] amdgpu 0000:18:00.0: VM memory stats for proc virt-manager(18109) task python3:cs0(17566) is non-zero when fini
+[ 1694.363788] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=18758 DF PROTO=2 
+[ 1714.366114] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=22105 DF PROTO=2 
+[ 1734.368419] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23694 DF PROTO=2 
+[ 1754.370818] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=29551 DF PROTO=2 
+[ 1773.039391] audit: type=1400 audit(1796518753.523:275): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18671 comm="apparmor_parser"
+[ 1773.039618] audit: type=1400 audit(1796518753.523:276): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18671 comm="apparmor_parser"
+[ 1773.098387] audit: type=1400 audit(1796518753.582:277): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18674 comm="apparmor_parser"
+[ 1773.102030] audit: type=1400 audit(1796518753.586:278): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18674 comm="apparmor_parser"
+[ 1773.160406] audit: type=1400 audit(1796518753.644:279): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18678 comm="apparmor_parser"
+[ 1773.163938] audit: type=1400 audit(1796518753.648:280): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18678 comm="apparmor_parser"
+[ 1773.223805] audit: type=1400 audit(1796518753.708:281): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18682 comm="apparmor_parser"
+[ 1773.224003] audit: type=1400 audit(1796518753.708:282): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18682 comm="apparmor_parser"
+[ 1773.302380] audit: type=1400 audit(1796518753.786:283): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18690 comm="apparmor_parser"
+[ 1773.305991] audit: type=1400 audit(1796518753.790:284): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=18690 comm="apparmor_parser"
+[ 1774.373060] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=29602 DF PROTO=2 
+[ 1792.084642] kauditd_printk_skb: 1 callbacks suppressed
+[ 1792.084644] audit: type=1400 audit(1796518772.568:286): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=18772 comm="apparmor_parser"
+[ 1794.375398] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=40618 DF PROTO=2 
+[ 1800.596589] amdgpu 0000:18:00.0: VM memory stats for proc virt-manager(18754) task python3:cs0(18158) is non-zero when fini
+[ 1814.377716] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=44987 DF PROTO=2 
+[ 1834.379040] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=59159 DF PROTO=2 
+[ 1837.145761] audit: type=1400 audit(1796518817.630:287): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19256 comm="apparmor_parser"
+[ 1837.145986] audit: type=1400 audit(1796518817.630:288): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19256 comm="apparmor_parser"
+[ 1837.205510] audit: type=1400 audit(1796518817.689:289): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19259 comm="apparmor_parser"
+[ 1837.216995] audit: type=1400 audit(1796518817.701:290): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19259 comm="apparmor_parser"
+[ 1837.277581] audit: type=1400 audit(1796518817.761:291): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19263 comm="apparmor_parser"
+[ 1837.280983] audit: type=1400 audit(1796518817.765:292): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19263 comm="apparmor_parser"
+[ 1837.340358] audit: type=1400 audit(1796518817.824:293): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19267 comm="apparmor_parser"
+[ 1837.340565] audit: type=1400 audit(1796518817.824:294): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19267 comm="apparmor_parser"
+[ 1837.417352] audit: type=1400 audit(1796518817.901:295): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19275 comm="apparmor_parser"
+[ 1837.420933] audit: type=1400 audit(1796518817.905:296): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19275 comm="apparmor_parser"
+[ 1854.380388] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=12878 DF PROTO=2 
+[ 1874.381729] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=16593 DF PROTO=2 
+[ 1894.383063] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=32176 DF PROTO=2 
+[ 1914.384389] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=37812 DF PROTO=2 
+[ 1932.823508] kauditd_printk_skb: 1 callbacks suppressed
+[ 1932.823510] audit: type=1400 audit(1796518913.307:298): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19483 comm="apparmor_parser"
+[ 1934.385703] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=55483 DF PROTO=2 
+[ 1954.344401] audit: type=1400 audit(1796518934.828:299): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19948 comm="apparmor_parser"
+[ 1954.344632] audit: type=1400 audit(1796518934.828:300): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19948 comm="apparmor_parser"
+[ 1954.387031] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=56883 DF PROTO=2 
+[ 1954.404682] audit: type=1400 audit(1796518934.889:301): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19951 comm="apparmor_parser"
+[ 1954.408971] audit: type=1400 audit(1796518934.893:302): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19951 comm="apparmor_parser"
+[ 1954.469714] audit: type=1400 audit(1796518934.954:303): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19955 comm="apparmor_parser"
+[ 1954.474939] audit: type=1400 audit(1796518934.959:304): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19955 comm="apparmor_parser"
+[ 1954.537196] audit: type=1400 audit(1796518935.021:305): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19959 comm="apparmor_parser"
+[ 1954.537402] audit: type=1400 audit(1796518935.021:306): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19959 comm="apparmor_parser"
+[ 1954.617269] audit: type=1400 audit(1796518935.101:307): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=19967 comm="apparmor_parser"
+[ 1954.620970] audit: type=1400 audit(1796518935.105:308): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=19967 comm="apparmor_parser"
+[ 1960.795795] kauditd_printk_skb: 1 callbacks suppressed
+[ 1960.795798] audit: type=1400 audit(1796518941.280:310): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20055 comm="apparmor_parser"
+[ 1966.207505] amdgpu 0000:18:00.0: VM memory stats for proc virt-manager(20034) task python3:cs0(19499) is non-zero when fini
+[ 1974.388363] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=61164 DF PROTO=2 
+[ 1979.282605] audit: type=1400 audit(1796518959.766:311): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20510 comm="apparmor_parser"
+[ 1979.282845] audit: type=1400 audit(1796518959.767:312): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=20510 comm="apparmor_parser"
+[ 1979.341620] audit: type=1400 audit(1796518959.825:313): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20513 comm="apparmor_parser"
+[ 1979.345002] audit: type=1400 audit(1796518959.829:314): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=20513 comm="apparmor_parser"
+[ 1979.404904] audit: type=1400 audit(1796518959.889:315): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20517 comm="apparmor_parser"
+[ 1979.410998] audit: type=1400 audit(1796518959.895:316): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=20517 comm="apparmor_parser"
+[ 1979.470071] audit: type=1400 audit(1796518959.954:317): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20521 comm="apparmor_parser"
+[ 1979.470272] audit: type=1400 audit(1796518959.954:318): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=20521 comm="apparmor_parser"
+[ 1979.554935] audit: type=1400 audit(1796518960.039:319): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20529 comm="apparmor_parser"
+[ 1979.562947] audit: type=1400 audit(1796518960.047:320): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=20529 comm="apparmor_parser"
+[ 1994.389691] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=9149 DF PROTO=2 
+[ 2014.391023] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11490 DF PROTO=2 
+[ 2024.125830] kauditd_printk_skb: 1 callbacks suppressed
+[ 2024.125832] audit: type=1400 audit(1796519004.610:322): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=20632 comm="apparmor_parser"
+[ 2034.392357] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=30572 DF PROTO=2 
+[ 2048.456032] audit: type=1400 audit(1796519028.940:323): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21096 comm="apparmor_parser"
+[ 2048.456257] audit: type=1400 audit(1796519028.940:324): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21096 comm="apparmor_parser"
+[ 2048.516533] audit: type=1400 audit(1796519029.000:325): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21099 comm="apparmor_parser"
+[ 2048.520021] audit: type=1400 audit(1796519029.004:326): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21099 comm="apparmor_parser"
+[ 2048.579451] audit: type=1400 audit(1796519029.063:327): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21103 comm="apparmor_parser"
+[ 2048.585037] audit: type=1400 audit(1796519029.069:328): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21103 comm="apparmor_parser"
+[ 2048.644423] audit: type=1400 audit(1796519029.128:329): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21107 comm="apparmor_parser"
+[ 2048.644631] audit: type=1400 audit(1796519029.128:330): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21107 comm="apparmor_parser"
+[ 2048.724879] audit: type=1400 audit(1796519029.209:331): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21115 comm="apparmor_parser"
+[ 2048.735089] audit: type=1400 audit(1796519029.219:332): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21115 comm="apparmor_parser"
+[ 2054.393677] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=34563 DF PROTO=2 
+[ 2055.371171] kauditd_printk_skb: 1 callbacks suppressed
+[ 2055.371173] audit: type=1400 audit(1796519035.855:334): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21190 comm="apparmor_parser"
+[ 2074.395021] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=42322 DF PROTO=2 
+[ 2094.396359] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=47873 DF PROTO=2 
+[ 2114.397633] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=63015 DF PROTO=2 
+[ 2134.398944] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=9614 DF PROTO=2 
+[ 2154.400330] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=13304 DF PROTO=2 
+[ 2162.495270] audit: type=1400 audit(1796519142.979:335): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21683 comm="apparmor_parser"
+[ 2162.495494] audit: type=1400 audit(1796519142.979:336): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21683 comm="apparmor_parser"
+[ 2162.555042] audit: type=1400 audit(1796519143.039:337): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21686 comm="apparmor_parser"
+[ 2162.558941] audit: type=1400 audit(1796519143.043:338): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21686 comm="apparmor_parser"
+[ 2162.617843] audit: type=1400 audit(1796519143.102:339): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21690 comm="apparmor_parser"
+[ 2162.621894] audit: type=1400 audit(1796519143.106:340): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21690 comm="apparmor_parser"
+[ 2162.681404] audit: type=1400 audit(1796519143.165:341): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21694 comm="apparmor_parser"
+[ 2162.681609] audit: type=1400 audit(1796519143.165:342): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21694 comm="apparmor_parser"
+[ 2162.758733] audit: type=1400 audit(1796519143.243:343): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21702 comm="apparmor_parser"
+[ 2162.763857] audit: type=1400 audit(1796519143.248:344): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=21702 comm="apparmor_parser"
+[ 2174.401614] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23884 DF PROTO=2 
+[ 2194.402955] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=33915 DF PROTO=2 
+[ 2214.404268] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=35493 DF PROTO=2 
+[ 2217.753362] kauditd_printk_skb: 1 callbacks suppressed
+[ 2217.753364] audit: type=1400 audit(1796519198.236:346): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=21801 comm="apparmor_parser"
+[ 2234.405592] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=45566 DF PROTO=2 
+[ 2254.406947] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46605 DF PROTO=2 
+[ 2274.408284] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=65194 DF PROTO=2 
+[ 2294.409588] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=7676 DF PROTO=2 
+[ 2314.410889] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11404 DF PROTO=2 
+[ 2334.412211] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=20545 DF PROTO=2 
+[ 2354.413576] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=32414 DF PROTO=2 
+[ 2374.414918] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=39508 DF PROTO=2 
+[ 2394.416260] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=56243 DF PROTO=2 
+[ 2414.417586] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=7679 DF PROTO=2 
+[ 2434.418890] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11656 DF PROTO=2 
+[ 2454.420169] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=18578 DF PROTO=2 
+[ 2459.478805] audit: type=1400 audit(1796519439.963:347): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22403 comm="apparmor_parser"
+[ 2459.479023] audit: type=1400 audit(1796519439.963:348): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=22403 comm="apparmor_parser"
+[ 2459.537469] audit: type=1400 audit(1796519440.021:349): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22406 comm="apparmor_parser"
+[ 2459.540833] audit: type=1400 audit(1796519440.025:350): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=22406 comm="apparmor_parser"
+[ 2459.600901] audit: type=1400 audit(1796519440.085:351): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22410 comm="apparmor_parser"
+[ 2459.605934] audit: type=1400 audit(1796519440.090:352): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=22410 comm="apparmor_parser"
+[ 2459.664915] audit: type=1400 audit(1796519440.149:353): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22414 comm="apparmor_parser"
+[ 2459.665122] audit: type=1400 audit(1796519440.149:354): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=22414 comm="apparmor_parser"
+[ 2459.742765] audit: type=1400 audit(1796519440.227:355): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22422 comm="apparmor_parser"
+[ 2459.746919] audit: type=1400 audit(1796519440.231:356): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=22422 comm="apparmor_parser"
+[ 2474.421506] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=23125 DF PROTO=2 
+[ 2480.795108] kauditd_printk_skb: 1 callbacks suppressed
+[ 2480.795111] audit: type=1400 audit(1796519461.279:358): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=22502 comm="apparmor_parser"
+[ 2494.422896] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=25744 DF PROTO=2 
+[ 2514.424218] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=42138 DF PROTO=2 
+[ 2534.425543] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=48509 DF PROTO=2 
+[ 2554.426868] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=2320 DF PROTO=2 
+[ 2574.428209] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=5452 DF PROTO=2 
+[ 2594.429485] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=6599 DF PROTO=2 
+[ 2595.259068] audit: type=1400 audit(1796519575.741:359): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23604 comm="apparmor_parser"
+[ 2595.259293] audit: type=1400 audit(1796519575.741:360): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=23604 comm="apparmor_parser"
+[ 2595.317993] audit: type=1400 audit(1796519575.799:361): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23607 comm="apparmor_parser"
+[ 2595.321259] audit: type=1400 audit(1796519575.803:362): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=23607 comm="apparmor_parser"
+[ 2595.381316] audit: type=1400 audit(1796519575.863:363): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23611 comm="apparmor_parser"
+[ 2595.385270] audit: type=1400 audit(1796519575.867:364): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=23611 comm="apparmor_parser"
+[ 2595.446375] audit: type=1400 audit(1796519575.928:365): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23615 comm="apparmor_parser"
+[ 2595.446583] audit: type=1400 audit(1796519575.928:366): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=23615 comm="apparmor_parser"
+[ 2595.529473] audit: type=1400 audit(1796519576.011:367): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23623 comm="apparmor_parser"
+[ 2595.533259] audit: type=1400 audit(1796519576.015:368): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=23623 comm="apparmor_parser"
+[ 2604.083437] kauditd_printk_skb: 1 callbacks suppressed
+[ 2604.083439] audit: type=1400 audit(1796519584.565:370): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=23711 comm="apparmor_parser"
+[ 2614.430845] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=8234 DF PROTO=2 
+[ 2634.432160] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=14759 DF PROTO=2 
+[ 2654.433529] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26667 DF PROTO=2 
+[ 2674.434863] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=42105 DF PROTO=2 
+[ 2694.436175] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=55728 DF PROTO=2 
+[ 2699.086395] amdgpu 0000:18:00.0: VM memory stats for proc virt-manager(23689) task python3:cs0(23151) is non-zero when fini
+[ 2714.437509] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=4907 DF PROTO=2 
+[ 2734.438843] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=8488 DF PROTO=2 
+[ 2735.032815] audit: type=1400 audit(1796519715.514:371): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=24232 comm="apparmor_parser"
+[ 2735.033046] audit: type=1400 audit(1796519715.515:372): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=24232 comm="apparmor_parser"
+[ 2735.096483] audit: type=1400 audit(1796519715.578:373): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=24235 comm="apparmor_parser"
+[ 2735.101152] audit: type=1400 audit(1796519715.583:374): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=24235 comm="apparmor_parser"
+[ 2735.163154] audit: type=1400 audit(1796519715.645:375): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=24239 comm="apparmor_parser"
+[ 2735.167153] audit: type=1400 audit(1796519715.649:376): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=24239 comm="apparmor_parser"
+[ 2735.227657] audit: type=1400 audit(1796519715.709:377): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=24243 comm="apparmor_parser"
+[ 2735.231148] audit: type=1400 audit(1796519715.713:378): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=24243 comm="apparmor_parser"
+[ 2735.293480] audit: type=1400 audit(1796519715.775:379): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=24247 comm="apparmor_parser"
+[ 2735.293765] audit: type=1400 audit(1796519715.775:380): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960//passt" pid=24247 comm="apparmor_parser"
+[ 2735.304894] virbr0: port 1(vnet2) entered blocking state
+[ 2735.304897] virbr0: port 1(vnet2) entered disabled state
+[ 2735.304902] vnet2: entered allmulticast mode
+[ 2735.304941] vnet2: entered promiscuous mode
+[ 2735.305090] virbr0: port 1(vnet2) entered blocking state
+[ 2735.305093] virbr0: port 1(vnet2) entered listening state
+[ 2735.360874] [UFW BLOCK] IN=enp16s0 OUT= MAC= SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[ 2735.360972] [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[ 2735.361069] [UFW BLOCK] IN=enp16s0 OUT= MAC= SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[ 2735.361157] [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[ 2735.370807] [UFW BLOCK] IN=enp16s0 OUT= MAC=33:33:00:00:00:01:d8:b3:2f:c4:18:ff:86:dd SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[ 2735.370835] [UFW BLOCK] IN=enp16s0 OUT= MAC=33:33:00:00:00:01:d8:b3:2f:c4:18:ff:86:dd SRC=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=379242 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[ 2735.395484] [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:00:00:01:34:5a:60:66:6c:a1:86:dd SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=288 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=248 
+[ 2735.397148] [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:00:00:01:34:5a:60:66:6c:a1:86:dd SRC=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=90 TC=0 HOPLIMIT=1 FLOWLBL=662933 PROTO=UDP SPT=27036 DPT=27036 LEN=50 
+[ 2735.417458] [UFW BLOCK] IN=enp16s0 OUT= MAC=34:5a:60:66:6c:a1:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=72286 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[ 2735.419262] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=808046 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[ 2737.310855] virbr0: port 1(vnet2) entered learning state
+[ 2739.358872] virbr0: port 1(vnet2) entered forwarding state
+[ 2739.358877] virbr0: topology change detected, propagating
+[ 2754.440103] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=28480 DF PROTO=2 
+[ 2760.594625] [UFW BLOCK] IN=wlan0 OUT= MAC=d8:b3:2f:c4:18:ff:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:0bcb:f3e0:a99c:69c6 LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=808046 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[ 2764.743057] virbr0: port 1(vnet2) entered disabled state
+[ 2764.743299] vnet2 (unregistering): left allmulticast mode
+[ 2764.743301] vnet2 (unregistering): left promiscuous mode
+[ 2764.743303] virbr0: port 1(vnet2) entered disabled state
+[ 2766.217064] kauditd_printk_skb: 20 callbacks suppressed
+[ 2766.217066] audit: type=1400 audit(1796519746.699:401): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-95cf7587-bce5-4218-814d-93c30f4f9960" pid=25054 comm="apparmor_parser"
+[ 2774.441485] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=47980 DF PROTO=2 
+[ 2777.556983] audit: type=1400 audit(1796519758.037:402): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25078 comm="apparmor_parser"
+[ 2777.557212] audit: type=1400 audit(1796519758.038:403): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=25078 comm="apparmor_parser"
+[ 2777.615942] audit: type=1400 audit(1796519758.096:404): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25081 comm="apparmor_parser"
+[ 2777.619267] audit: type=1400 audit(1796519758.100:405): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=25081 comm="apparmor_parser"
+[ 2777.677830] audit: type=1400 audit(1796519758.158:406): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25085 comm="apparmor_parser"
+[ 2777.681322] audit: type=1400 audit(1796519758.162:407): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=25085 comm="apparmor_parser"
+[ 2777.741084] audit: type=1400 audit(1796519758.222:408): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25089 comm="apparmor_parser"
+[ 2777.741294] audit: type=1400 audit(1796519758.222:409): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=25089 comm="apparmor_parser"
+[ 2777.820683] audit: type=1400 audit(1796519758.301:410): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25097 comm="apparmor_parser"
+[ 2777.829230] audit: type=1400 audit(1796519758.310:411): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=25097 comm="apparmor_parser"
+[ 2783.611090] kauditd_printk_skb: 1 callbacks suppressed
+[ 2783.611092] audit: type=1400 audit(1796519764.092:413): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=25382 comm="apparmor_parser"
+[ 2783.835618] [UFW BLOCK] IN=enp16s0 OUT= MAC=34:5a:60:66:6c:a1:a8:a1:59:24:42:65:86:dd SRC=fe80:0000:0000:0000:fe1f:3588:0bbd:7fde DST=fe80:0000:0000:0000:58d3:ebe3:98c1:e43a LEN=227 TC=0 HOPLIMIT=128 FLOWLBL=72286 PROTO=UDP SPT=27036 DPT=27036 LEN=187 
+[ 2794.442810] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=59817 DF PROTO=2 
+[ 2814.444173] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=10401 DF PROTO=2 
+[ 2834.445468] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=11750 DF PROTO=2 
+[ 2844.014483] audit: type=1400 audit(1796519824.495:414): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26028 comm="apparmor_parser"
+[ 2844.014705] audit: type=1400 audit(1796519824.495:415): apparmor="STATUS" operation="profile_load" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=26028 comm="apparmor_parser"
+[ 2844.073568] audit: type=1400 audit(1796519824.554:416): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26031 comm="apparmor_parser"
+[ 2844.077476] audit: type=1400 audit(1796519824.558:417): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=26031 comm="apparmor_parser"
+[ 2844.137471] audit: type=1400 audit(1796519824.618:418): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26035 comm="apparmor_parser"
+[ 2844.141496] audit: type=1400 audit(1796519824.622:419): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=26035 comm="apparmor_parser"
+[ 2844.202338] audit: type=1400 audit(1796519824.683:420): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26039 comm="apparmor_parser"
+[ 2844.202544] audit: type=1400 audit(1796519824.683:421): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=26039 comm="apparmor_parser"
+[ 2844.282806] audit: type=1400 audit(1796519824.763:422): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26047 comm="apparmor_parser"
+[ 2844.286654] audit: type=1400 audit(1796519824.767:423): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97//passt" pid=26047 comm="apparmor_parser"
+[ 2854.446802] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=14681 DF PROTO=2 
+[ 2871.120860] kauditd_printk_skb: 1 callbacks suppressed
+[ 2871.120863] audit: type=1400 audit(1796519851.601:425): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="libvirt-3704be8c-96ca-4b35-970d-8011598d6a97" pid=26209 comm="apparmor_parser"
+[ 2874.448155] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=17558 DF PROTO=2 
+[ 2894.449468] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=26443 DF PROTO=2 
+[ 2914.450805] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=40934 DF PROTO=2 
+[ 2934.453136] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=48484 DF PROTO=2 
+[ 2954.454453] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=52845 DF PROTO=2 
+[ 2974.455772] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=60051 DF PROTO=2 
+[ 2994.457080] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=3280 DF PROTO=2 
+[ 3014.458435] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=6727 DF PROTO=2 
+[ 3034.459768] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=20429 DF PROTO=2 
+[ 3054.461083] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=30755 DF PROTO=2 
+[ 3074.462391] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=43396 DF PROTO=2 
+[ 3094.463748] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=46236 DF PROTO=2 
+[ 3114.465058] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=58396 DF PROTO=2 
+[ 3134.466377] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=5381 DF PROTO=2 
+[ 3154.467740] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=24045 DF PROTO=2 
+[ 3174.469070] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=35763 DF PROTO=2 
+[ 3194.470359] [UFW BLOCK] IN=enp16s0 OUT= MAC=01:00:5e:00:00:01:7c:10:c9:7d:6d:a8:08:00 SRC=192.168.50.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0x00 TTL=1 ID=50431 DF PROTO=2
+
+
+
+
+
+marcus@BORBTRON-5000:~$ inxi -F
+
+System:
+  Host: BORBTRON-5000 Kernel: 7.3.5-pikaos arch: x86_64 bits: 64
+  Desktop: KDE Plasma v: 6.7.4 Distro: PikaOS 4 nest
+Machine:
+  Type: Desktop Mobo: Micro-Star model: X670E GAMING PLUS WIFI (MS-7E16)
+    v: 1.0 serial: <superuser required> Firmware: UEFI vendor: American
+    Megatrends LLC. v: 1.D4 date: 09/07/2026
+CPU:
+  Info: 8-core model: AMD Ryzen 7 7800X3D bits: 64 type: MT MCP cache:
+    L2: 8 MiB
+  Speed (MHz): avg: 2983 min/max: 426/5053 cores: 1: 2983 2: 2983 3: 2983
+    4: 2983 5: 2983 6: 2983 7: 2983 8: 2983 9: 2983 10: 2983 11: 2983 12: 2983
+    13: 2983 14: 2983 15: 2983 16: 2983
+Graphics:
+  Device-1: Advanced Micro Devices [AMD/ATI] Navi 48 [Radeon RX 9070/9070
+    XT/9070 GRE] driver: amdgpu v: kernel
+  Device-2: Advanced Micro Devices [AMD/ATI] Raphael [Radeon 610M]
+    driver: amdgpu v: kernel
+  Device-3: Logitech Brio 101 driver: snd-usb-audio,uvcvideo type: USB
+  Display: wayland server: X.Org v: 26.0.99 with: Xwayland v: 26.0.99
+    compositor: kwin_wayland driver: dri: radeonsi gpu: amdgpu resolution:
+    1: 2560x1440~165Hz 2: 1920x1080~60Hz
+  API: EGL v: 1.5 drivers: radeonsi,swrast
+    platforms: gbm,wayland,x11,surfaceless,device
+  API: OpenGL v: 4.6 vendor: amd mesa v: 26.3.1 renderer: AMD Ryzen 7
+    7800X3D 8-Core Processor (radeonsi raphael_mendocino ACO DRM 3.64
+    7.3.5-pikaos)
+  API: Vulkan v: 1.4.357 drivers: radv,llvmpipe surfaces: N/A
+  Info: Tools: api: clinfo, eglinfo, glxinfo, vulkaninfo
+    de: kscreen-console,kscreen-doctor x11: xdriinfo, xdpyinfo, xprop, xrandr
+Audio:
+  Device-1: Advanced Micro Devices [AMD/ATI] Navi 48 HDMI/DP Audio
+    driver: snd_hda_intel
+  Device-2: Advanced Micro Devices [AMD/ATI] Radeon High Definition Audio
+    driver: snd_hda_intel
+  Device-3: Advanced Micro Devices [AMD] Ryzen HD Audio
+    driver: snd_hda_intel
+  Device-4: Logitech Brio 101 driver: snd-usb-audio,uvcvideo type: USB
+  Device-5: SteelSeries ApS Arctis 1 Wireless
+    driver: hid-generic,snd-usb-audio,usbhid type: USB
+  API: ALSA v: k7.3.5-pikaos status: kernel-api
+  Server-1: PipeWire v: 1.6.12 status: active
+Network:
+  Device-1: Realtek RTL8125 2.5GbE driver: r8169
+  IF: enp16s0 state: up speed: 1000 Mbps duplex: full mac: 34:5a:60:66:6c:a1
+  Device-2: MEDIATEK MT7922 802.11ax PCI Express Wireless Network Adapter
+    driver: mt7921e
+  IF: wlan0 state: up mac: d8:b3:2f:c4:18:ff
+  IF-ID-1: virbr0 state: down mac: 52:54:00:91:26:50
+Bluetooth:
+  Device-1: MediaTek Wireless_Device driver: btusb type: USB
+  Report: hciconfig ID: hci0 state: up address: D8:B3:2F:C4:19:00 bt-v: 5.3
+Drives:
+  Local Storage: total: 1.82 TiB used: 614.66 GiB (33.0%)
+  ID-1: /dev/nvme0n1 vendor: Crucial model: CT2000P310SSD8 size: 1.82 TiB
+Partition:
+  ID-1: / size: 1.82 TiB used: 614.19 GiB (33.0%) fs: xfs dev: /dev/dm-0
+  ID-2: /boot size: 965.9 MiB used: 272.4 MiB (28.2%) fs: ext4
+    dev: /dev/nvme0n1p2
+  ID-3: /boot/efi size: 498 MiB used: 208.7 MiB (41.9%) fs: vfat
+    dev: /dev/nvme0n1p1
+Swap:
+  ID-1: swap-1 type: zram size: 30.22 GiB used: 3.3 MiB (0.0%) dev: /dev/zram0
+Sensors:
+  Src: /sys System Temperatures: cpu: 46.2 C mobo: N/A
+  Fan Speeds (rpm): N/A
+  GPU: device: amdgpu temp: 35.0 C device: amdgpu temp: 31.0 C
+Info:
+  Memory: total: 32 GiB note: est. available: 30.22 GiB used: 5.94 GiB (19.7%)
+  Processes: 463 Uptime: 2h 27m Shell: Bash inxi: 3.3.41
+
